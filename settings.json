@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "herobrinesmplegend.aternos.me",
-    "port": 29128,
+    "ip": "smoothfps.aternos.me",
+    "port": 44548,
     "version": "1.20.1",
     "try-creative": false
   },
